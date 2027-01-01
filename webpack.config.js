@@ -9,6 +9,6 @@ export default {
   },
   devtool: "eval-source-map",
   module: {
-    rules: [{ test: /\.(png|svg|jpg|jpeg|gif)$/i, type: "asset/resource" }],
+    rules: [{ test: /\.(jpg)$/i, type: "asset/resource" }],
   },
 };
