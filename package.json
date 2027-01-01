@@ -20,6 +20,7 @@
   "homepage": "https://github.com/popsicleDeck/restaurant-page#readme",
   "devDependencies": {
     "webpack": "^5.114.5",
-    "webpack-cli": "^8.0.0"
+    "webpack-cli": "^8.0.0",
+    "webpack-dev-server": "^6.4.1"
   }
 }
